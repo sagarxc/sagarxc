@@ -2,7 +2,7 @@
 <h3 align="center">QA Engineer · Automation Enthusiast · Aspiring SDET</h3>
 <p align="center"><i>Finding bugs. Automating tests. Engineering quality.</i></p>
 <p align="center">
-  <a href="https://sagaryessee.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://sagarxc.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ## About Me
@@ -67,8 +67,8 @@ I'm a Computer Science graduate and QA Engineer with hands-on experience in web,
 
 ## Connect With Me
 
-- 🌐 [Portfolio](https://sagaryessee.github.io/)
-- 📄 [Resume](https://sagaryessee.github.io/assets/Sagar_Chintamani.pdf)
+- 🌐 [Portfolio](https://sagarxc.github.io/)
+- 📄 [Resume](https://sagarxc.github.io/assets/Sagar_Chintamani.pdf)
 
 ---
 
